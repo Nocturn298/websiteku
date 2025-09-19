@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Website Perkenalan Diri - Gacor Version</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600&display=swap" rel="stylesheet" />
+  <style>
+    /* Reset */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      transition: all 0.3s ease;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(135deg, #00c6ff, #0072ff);
+      color: #fff;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 40px 20px;
+    }
+
+    header {
+      text-align: center;
+      margin-bottom: 50px;
+      text-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+    }
+
+    header h1 {
+      font-weight: 600;
+      font-size: 3rem;
+      color: #fff;
+      letter-spacing: 2px;
+      cursor: default;
+      user-select: none;
+    }
+
+    header p {
+      font-weight: 300;
+      font-size: 1.25rem;
+      margin-top: 10px;
+      color: #d0e9ff;
+    }
+
+    .container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 40px;
+      width: 100%;
+      max-width: 1000px;
+    }
+
+    .card {
+      background: rgba(255, 255, 255, 0.1);
+      border-radius: 20px;
+      box-shadow: 0 8px 32px rgba(0, 0, 0, 0.15);
+      overflow: hidden;
+      cursor: pointer;
+      backdrop-filter: blur(10px);
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.4s cubic-bezier(0.4, 0, 0.2, 1), box-shadow 0.4s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-15px) scale(1.05);
+      box-shadow: 0 15px 40px rgba(0, 123, 255, 0.6);
+    }
+
+    .card img {
+      width: 100%;
+      height: 240px;
+      object-fit: contain;
+      background-color: #f0f0f0;
+      transition: filter 0.4s ease;
+    }
+
+    .card:hover img {
+      filter: brightness(1.1);
+    }
+
+    .card-content {
+      padding: 25px 30px;
+      color: #e0eaff;
+      flex-grow: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    .card-content h4 {
+      margin-bottom: 20px;
+      font-weight: 600;
+      font-size: 1.5rem;
+      color: #4acaff;
+      letter-spacing: 1px;
+      text-shadow: 0 0 8px #1f9fff;
+    }
+
+    .card-content ol {
+      list-style-type: decimal;
+      padding-left: 20px;
+      font-weight: 300;
+      font-size: 1.1rem;
+      color: #d0e9ff;
+      line-height: 1.6;
+    }
+
+    .card-content ol li {
+      margin-bottom: 12px;
+      transition: color 0.3s ease;
+    }
+
+    .card-content ol li:hover {
+      color: #00f0ff;
+    }
+
+    @media (max-width: 480px) {
+      header h1 {
+        font-size: 2.2rem;
+      }
+
+      .card img {
+        height: 200px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1 ondrag="alert('Jangan digeser ya')">Website Perkenalan Diri</h1>
+    <p>Halo teman-teman, selamat datang di website perkenalan kami!</p>
+  </header>
+
+  <div class="container">
+    <div class="card" onclick="alert('JANGAN SENTUH AKU MAS!')">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTtFB2XyuwQFzxuhIuufBr_oAyFMJ3oObqLLA&s" alt="Foto Akbar" />
+      <div class="card-content">
+        <h4>Identitas Akbar</h4>
+        <ol>
+          <li>Nama: Akbar</li>
+          <li>Alamat: Depok, Sleman</li>
+          <li>Hobi: Main ML</li>
+        </ol>
+      </div>
+    </div>
+
+    <div class="card" onclick="alert('JANGAN SENTUH AKU MAS!')">
+      <img src="https://www.shutterstock.com/image-vector/ripplexrp-coin-vector-illustrations-on-260nw-2421021519.jpg" alt="Foto Rafa" />
+      <div class="card-content">
+        <h4>Identitas Rafa</h4>
+        <ol>
+          <li>Nama: Rafa</li>
+          <li>Alamat: Depok, Sleman</li>
+          <li>Hobi: Main ML</li>
+        </ol>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
